@@ -1,2 +1,0 @@
-BitArrayTests 1 0.491679
----

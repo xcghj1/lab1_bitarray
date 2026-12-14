@@ -1,4 +1,0 @@
-C:/proga/Oop_c++/lab1_Bitarray/build/CMakeFiles/run_tests.dir
-C:/proga/Oop_c++/lab1_Bitarray/build/CMakeFiles/test.dir
-C:/proga/Oop_c++/lab1_Bitarray/build/CMakeFiles/edit_cache.dir
-C:/proga/Oop_c++/lab1_Bitarray/build/CMakeFiles/rebuild_cache.dir
