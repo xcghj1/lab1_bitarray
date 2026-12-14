@@ -1,0 +1,54 @@
+Start testing: Nov 30 08:44 Новосибирское стандартное время
+----------------------------------------------------------
+1/1 Testing: BitArrayTests
+1/1 Test: BitArrayTests
+Command: "C:/proga/Oop_c++/lab1_Bitarray/build/run_tests.exe"
+Directory: C:/proga/Oop_c++/lab1_Bitarray/build
+"BitArrayTests" start time: Nov 30 08:44 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+[==========] Running 14 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 14 tests from BitArrayTest
+[ RUN      ] BitArrayTest.Constructors
+[       OK ] BitArrayTest.Constructors (0 ms)
+[ RUN      ] BitArrayTest.AssignmentAndSwap
+[       OK ] BitArrayTest.AssignmentAndSwap (0 ms)
+[ RUN      ] BitArrayTest.ResizeAndClearAndPushBack
+[       OK ] BitArrayTest.ResizeAndClearAndPushBack (0 ms)
+[ RUN      ] BitArrayTest.LogicOperations
+[       OK ] BitArrayTest.LogicOperations (0 ms)
+[ RUN      ] BitArrayTest.CompoundLogicOperations
+[       OK ] BitArrayTest.CompoundLogicOperations (0 ms)
+[ RUN      ] BitArrayTest.Shifts
+[       OK ] BitArrayTest.Shifts (0 ms)
+[ RUN      ] BitArrayTest.NonMutatingShifts
+[       OK ] BitArrayTest.NonMutatingShifts (0 ms)
+[ RUN      ] BitArrayTest.SetAndReset
+[       OK ] BitArrayTest.SetAndReset (0 ms)
+[ RUN      ] BitArrayTest.SetResetAdditional
+[       OK ] BitArrayTest.SetResetAdditional (0 ms)
+[ RUN      ] BitArrayTest.InfoMethods
+[       OK ] BitArrayTest.InfoMethods (0 ms)
+[ RUN      ] BitArrayTest.IndexOperator
+[       OK ] BitArrayTest.IndexOperator (0 ms)
+[ RUN      ] BitArrayTest.ComparisonOperators
+[       OK ] BitArrayTest.ComparisonOperators (0 ms)
+[ RUN      ] BitArrayTest.ResizeAdditional
+[       OK ] BitArrayTest.ResizeAdditional (0 ms)
+[ RUN      ] BitArrayTest.EmptyArray
+[       OK ] BitArrayTest.EmptyArray (0 ms)
+[----------] 14 tests from BitArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 14 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 14 tests.
+<end of output>
+Test time =   0.49 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayTests" end time: Nov 30 08:44 Новосибирское стандартное время
+"BitArrayTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 08:44 Новосибирское стандартное время
